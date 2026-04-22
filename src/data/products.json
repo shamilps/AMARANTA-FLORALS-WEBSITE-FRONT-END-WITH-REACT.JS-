@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Rose Bouquet",
+    "price": 999,
+    "description": "Fresh red rose bouquet for special occasions."
+  },
+  {
+    "id": 2,
+    "name": "Tulip Basket",
+    "price": 1299,
+    "description": "Beautiful colorful tulips arranged in a basket."
+  },
+  {
+    "id": 3,
+    "name": "Orchid Vase",
+    "price": 1499,
+    "description": "Elegant orchids placed in a glass vase."
+  },
+  {
+    "id": 4,
+    "name": "Sunflower Bunch",
+    "price": 799,
+    "description": "Bright sunflowers to bring joy and warmth."
+  },
+  {
+    "id": 5,
+    "name": "Mixed Flower Box",
+    "price": 1599,
+    "description": "Premium mixed flowers in a stylish gift box."
+  },
+  {
+    "id": 6,
+    "name": "Lily Arrangement",
+    "price": 1199,
+    "description": "Classic white lilies in floral arrangement."
+  },
+  {
+    "id": 7,
+    "name": "Carnation Bouquet",
+    "price": 899,
+    "description": "Soft pink carnation bouquet."
+  },
+  {
+    "id": 8,
+    "name": "Peony Basket",
+    "price": 1799,
+    "description": "Luxury peony flowers in a basket."
+  },
+  {
+    "id": 9,
+    "name": "Gerbera Combo",
+    "price": 699,
+    "description": "Vibrant gerbera flower combo."
+  },
+  {
+    "id": 10,
+    "name": "Premium Wedding Bouquet",
+    "price": 2499,
+    "description": "Exclusive bouquet for weddings."
+  },
+  {
+    "id": 11,
+    "name": "Lavender Bunch",
+    "price": 899,
+    "description": "Fragrant lavender flowers."
+  },
+  {
+    "id": 12,
+    "name": "Hydrangea Vase",
+    "price": 1399,
+    "description": "Blue hydrangea arrangement in vase."
+  },
+  {
+    "id": 13,
+    "name": "Daisy Basket",
+    "price": 999,
+    "description": "Fresh and cheerful daisy basket."
+  },
+  {
+    "id": 14,
+    "name": "Anniversary Combo",
+    "price": 1999,
+    "description": "Romantic floral set for anniversaries."
+  },
+  {
+    "id": 15,
+    "name": "Romantic Red Box",
+    "price": 1699,
+    "description": "Luxury red roses in gift box."
+  },
+  {
+    "id": 16,
+    "name": "Spring Mix Bouquet",
+    "price": 1099,
+    "description": "Seasonal spring flower mix."
+  },
+  {
+    "id": 17,
+    "name": "Baby Pink Roses",
+    "price": 1299,
+    "description": "Soft and elegant pink roses."
+  },
+  {
+    "id": 18,
+    "name": "Exotic Flower Vase",
+    "price": 1899,
+    "description": "Imported exotic flowers."
+  },
+  {
+    "id": 19,
+    "name": "Birthday Flower Combo",
+    "price": 1499,
+    "description": "Perfect birthday floral gift."
+  },
+  {
+    "id": 20,
+    "name": "Luxury Floral Hamper",
+    "price": 2999,
+    "description": "Premium floral hamper set."
+  },
+  {
+    "id": 21,
+    "name": "Golden Iris Bouquet",
+    "price": 1099,
+    "description": "Stunning yellow iris arrangement."
+  },
+  {
+    "id": 22,
+    "name": "White Chrysanthemum Bunch",
+    "price": 849,
+    "description": "Pure white chrysanthemum bunch."
+  },
+  {
+    "id": 23,
+    "name": "Pink Orchid Box",
+    "price": 1799,
+    "description": "Delicate pink orchids presented in a gift box."
+  },
+  {
+    "id": 24,
+    "name": "Classic Marigold Basket",
+    "price": 599,
+    "description": "Bright and festive marigold flowes."
+  },
+  {
+    "id": 25,
+    "name": "Vibrant Violet Combo",
+    "price": 1399,
+    "description": "Deep purple violets for any occasion."
+  },
+  {
+    "id": 26,
+    "name": "Sunny Daffodil Vase",
+    "price": 950,
+    "description": "Cheerful daffodils in a crystal vase."
+  },
+  {
+    "id": 27,
+    "name": "Mixed Wildflower Bouquet",
+    "price": 1150,
+    "description": "Rustic, charming mixed wildflowers."
+  },
+  {
+    "id": 28,
+    "name": "Red Anthurium Arrangement",
+    "price": 1550,
+    "description": "Bold and tropical red anthuriums."
+  },
+  {
+    "id": 29,
+    "name": "Peach Blossom Hamper",
+    "price": 2199,
+    "description": "Elegantly curated peach blooms in a premium hamper."
+  },
+  {
+    "id": 30,
+    "name": "Midnight Blue Rose Box",
+    "price": 2599,
+    "description": "Rare midnight blue roses in a deluxe black box."
+  }
+]
